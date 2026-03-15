@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interlinked Capital - Strategic Fleet & Equipment Finance Solutions for South African Businesses">
+    <meta name="keywords" content="Interlinked Capital, fleet finance, equipment financing, vehicle subscription, business finance South Africa">
+    <meta name="author" content="Interlinked Capital">
+    <meta property="og:title" content="Interlinked Capital | Fleet & Equipment Finance">
+    <meta property="og:description" content="Flexible financing solutions for commercial vehicles and equipment. Grow your business with our expert fleet finance services.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://interlinkedcapital.co.za/images/og-image.jpg">
+    <title>Interlinked Capital | Fleet & Equipment Finance Solutions</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        :root {
+            --primary: #0a0e17;
+            --secondary: #111827;
+            --accent: #3b82f6;
+            --accent-glow: #60a5fa;
+            --success: #10b981;
+            --text: #f3f4f6;
+            --text-muted: #9ca3af;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --glass-highlight: rgba(255, 255, 255, 0.15);
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--primary);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        /* Animated Background */
+        .bg-gradient {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(ellipse at 20% 20%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 80%, rgba(16, 185, 129, 0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(99, 102, 241, 0.08) 0%, transparent 60%),
+                var(--primary);
+        }
+        
+        .bg-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-image: 
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* Glass Card */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 var(--glass-highlight);
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            background: rgba(10, 14, 23, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #3b82f6;
+            letter-spacing: -1px;
+        }
+        
+        .logo span {
+            color: var(--text);
+        }
+        
+        /* Hero with scrolling images */
+        .hero {
+            padding: 10rem 0 6rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-slides {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+        
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            animation: slideShow 18s infinite;
+        }
+        
+        .hero-slide:nth-child(1) { animation-delay: 0s; }
+        .hero-slide:nth-child(2) { animation-delay: 6s; }
+        .hero-slide:nth-child(3) { animation-delay: 12s; }
+        
+        @keyframes slideShow {
+            0% { opacity: 0; }
+            5% { opacity: 0.6; }
+            28% { opacity: 0.6; }
+            33% { opacity: 0; }
+            100% { opacity: 0; }
+        }
+        
+        .hero > .container {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--text);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-cta {
+            background: linear-gradient(135deg, var(--accent), #6366f1);
+            padding: 0.6rem 1.5rem;
+            border-radius: 10px;
+            color: white !important;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+        }
+        
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(59, 130, 246, 0.5);
+        }
+        
+        .nav-cta::after { display: none !important; }
+        
+        /* Hero */
+        .hero {
+            padding: 10rem 0 6rem;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+        
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--text) 0%, var(--accent-glow) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), #6366f1);
+            color: white;
+            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(59, 130, 246, 0.5);
+        }
+        
+        .btn-glass {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text);
+            backdrop-filter: blur(10px);
+        }
+        
+        .btn-glass:hover {
+            background: var(--glass-highlight);
+            border-color: var(--accent);
+        }
+        
+        /* Stats */
+        .stats {
+            padding: 4rem 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .stat-card {
+            padding: 2rem;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--accent);
+            text-shadow: 0 0 30px var(--accent-glow);
+        }
+        
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        /* Services */
+        .services {
+            padding: 4rem 0;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .service-card {
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent), #6366f1);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+        }
+        
+        .service-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+        
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        
+        /* Fleet Visual */
+        .fleet-showcase {
+            padding: 4rem 0;
+        }
+        
+        .fleet-card {
+            padding: 0;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .fleet-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px 20px 0 0;
+        }
+        
+        .fleet-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 2rem;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+        }
+        
+        .fleet-content {
+            padding: 2rem;
+        }
+        
+        .fleet-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .fleet-content p {
+            color: var(--text-muted);
+        }
+        
+        /* CTA */
+        .cta {
+            padding: 6rem 0;
+            text-align: center;
+        }
+        
+        .cta-card {
+            padding: 4rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        
+        /* Footer */
+        footer {
+            padding: 3rem 0;
+            border-top: 1px solid var(--glass-border);
+            margin-top: 4rem;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #3b82f6;
+        }
+        
+        .footer-logo span {
+            color: var(--text);
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+        
+        .footer-copy {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+        
+        /* Mobile */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero {
+                padding: 8rem 0 4rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .footer-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .finance-comparison div[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+            }
+        }
+        
+        /* Floating elements */
+        .float-element {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.3;
+            z-index: -1;
+        }
+        
+        .float-1 {
+            width: 400px;
+            height: 400px;
+            background: var(--accent);
+            top: 10%;
+            right: -100px;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .float-2 {
+            width: 300px;
+            height: 300px;
+            background: var(--success);
+            bottom: 20%;
+            left: -50px;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(30px, -30px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+    <div class="float-element float-1"></div>
+    <div class="float-element float-2"></div>
+    
+    <header>
+        <div class="container">
+            <nav>
+                <!-- Logo removed - now in hero section -->
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#fleet">Fleet</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#" class="nav-cta" onclick="alert('CRM Login: Contact apps@interlinkedcapital.co.za for access'); return false;">CRM Login</a></li>
+                    <li><a href="#contact" class="nav-cta" style="background: linear-gradient(135deg, #10b981, #059669);">Apply for Finance</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-slides">
+            <div class="hero-slide" style="background-image: url('images/heavy-hitters.png');"></div>
+            <div class="hero-slide" style="background-image: url('images/harvest-titans.png');"></div>
+            <div class="hero-slide" style="background-image: url('images/ghost-fleet.png');"></div>
+        </div>
+        <div class="container">
+            <div class="hero-logo" style="text-align: center; margin-bottom: 2rem;">
+                <img src="ic-logo.jpg" alt="INTERLINKED CAPITAL" style="height: 350px; max-width: 100%;">
+            </div>
+            <h1>Fleet & Equipment<br>Finance Solutions</h1>
+            <p style="background: linear-gradient(135deg, var(--text) 0%, var(--accent-glow) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Flexible commercial vehicle subscriptions and equipment financing tailored for your business growth. From single vehicles to entire fleets.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Apply for Finance</a>
+                <a href="#services" class="btn btn-glass">Explore Services</a>
+            </div>
+        </div>
+    </section>
+    
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="glass stat-card">
+                    <div class="stat-number">R100M+</div>
+                    <div class="stat-label">Per Month Finance Originated</div>
+                </div>
+                <div class="glass stat-card">
+                    <div class="stat-number">300+</div>
+                    <div class="stat-label">Partner Dealers</div>
+                </div>
+                <div class="glass stat-card">
+                    <div class="stat-number">1 000+</div>
+                    <div class="stat-label">Businesses Funded</div>
+                </div>
+                <div class="glass stat-card">
+                    <div class="stat-number">24hr - 2 weeks</div>
+                    <div class="stat-label">Approval Time (pending assets & cost)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Finance Solutions</h2>
+                <p>Comprehensive fleet and equipment financing designed for South African businesses</p>
+            </div>
+            <div class="services-grid">
+                <div class="glass service-card">
+                    <div class="service-icon"><img src="images/vehicle-subscription.png" alt="Vehicle Subscription"></div>
+                    <h3>Vehicle Subscriptions</h3>
+                    <p>Flexible commercial vehicle subscriptions with no long-term commitment. Scale your fleet up or down as needed.</p>
+                </div>
+                <div class="glass service-card">
+                    <div class="service-icon"><img src="images/equipment-finance.png" alt="Equipment Finance"></div>
+                    <h3>Equipment Finance</h3>
+                    <p>Acquire the equipment and machinery your business needs with competitive financing rates and flexible terms.</p>
+                </div>
+                <div class="glass service-card">
+                    <div class="service-icon"><img src="images/credit-assessment.png" alt="Credit Assessment"></div>
+                    <h3>Credit Assessment</h3>
+                    <p>Fast, transparent credit evaluation using advanced risk assessment. Know your approval odds within hours.</p>
+                </div>
+                <div class="glass service-card">
+                    <div class="service-icon"><img src="images/insurance-services.png" alt="Value-Added Services"></div>
+                    <h3>Value-Added Services</h3>
+                    <p>Customer vetting, insurance integration, and telematics solutions to protect your investment.</p>
+                </div>
+                <div class="glass service-card">
+                    <div class="service-icon"><img src="images/aiot-integration.png" alt="AIoT Integration"></div>
+                    <h3>AIoT Integration</h3>
+                    <p>Seamless integration with AIoT devices and third-party systems for data-driven fleet insights.</p>
+                </div>
+                <div class="glass service-card">
+                    <div class="service-icon"><img src="images/partner-network.png" alt="Partner Network"></div>
+                    <h3>Partner Network</h3>
+                    <p>Access our network of verified dealers and service providers across South Africa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="fleet-showcase" id="fleet">
+        <div class="container">
+            <div class="section-header">
+                <h2>Financed Vehicle Categories</h2>
+                <p>We fund a wide range of commercial vehicles and equipment</p>
+            </div>
+            <div class="services-grid">
+                <div class="glass fleet-card">
+                    <img src="images/heavy-hitters.png" alt="Yellow Plant" class="fleet-image">
+                    <div class="fleet-content">
+                        <h3>Yellow Plant</h3>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="glass fleet-card">
+                    <img src="images/harvest-titans.png" alt="Agricultural Equipment" class="fleet-image">
+                    <div class="fleet-content">
+                        <h3>Agricultural Equipment</h3>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="glass fleet-card">
+                    <img src="images/ghost-fleet.png" alt="Commercial Fleets" class="fleet-image">
+                    <div class="fleet-content">
+                        <h3>Commercial Fleets</h3>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Interlinked Capital</h2>
+            </div>
+            <div class="glass" style="padding: 2rem; max-width: 900px; margin: 0 auto;">
+                <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 1.5rem;">
+                    Interlinked Capital serves as a vital strategic partner for commercial dealerships where in-house Finance & Insurance (F&I) agents often lack the technical skills required to navigate complex corporate and commercial finance structures. We actively bridge this gap by acting as an outsourced commercial specialist, directly connecting these dealerships with backend finance houses.
+                </p>
+                <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 1.5rem;">
+                    Our commercial finance expertise is highly specialized, focusing specifically on the agricultural and construction (yellow metal) industries. Within the agricultural sector, we work closely with major co-ops to implement proactive solutions, such as securing pre-approved facilities for farmers before the season even begins.
+                </p>
+                <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted);">
+                    To execute these corporate deals effectively, we rely on a highly integrated operational structure. The partner dealer must perform the invoicing, and all funds are routed through that specific dealer's code and related bank accounts. This ensures the transaction flows smoothly through established institutional channels, allowing us to successfully secure funding for the client and collaboratively earn the negotiated dealer incentive commission (DIC) without disrupting the dealer's existing compliance frameworks.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="finance-comparison" style="padding: 4rem 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Use a Finance Originator?</h2>
+                <p>See how Smart Asset Finance compares to traditional bank loans</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 900px; margin: 0 auto;">
+                <!-- Scenario A -->
+                <div class="glass" style="padding: 2rem; border: 1px solid rgba(239, 68, 68, 0.3);">
+                    <h3 style="color: #ef4444; font-size: 1.5rem; margin-bottom: 1rem; text-align: center;">❌ Traditional Bank Loan</h3>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Interest Rate</span>
+                            <span style="color: #ef4444; font-weight: 600;">Higher Prime +</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Credit Checks</span>
+                            <span style="color: #ef4444; font-weight: 600;">Multiple (damages score)</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Negotiation</span>
+                            <span style="color: #ef4444; font-weight: 600;">Biased to bank</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Turnaround Time</span>
+                            <span style="color: #ef4444; font-weight: 600;">24hr to 2 weeks</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Bank Commissions</span>
+                            <span style="color: #ef4444; font-weight: 600;">Passed to you</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Total Cost</span>
+                            <span style="color: #ef4444; font-weight: 700; font-size: 1.2rem;">💰 HIGHER</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Scenario B -->
+                <div class="glass" style="padding: 2rem; border: 1px solid rgba(16, 185, 129, 0.3);">
+                    <h3 style="color: #10b981; font-size: 1.5rem; margin-bottom: 1rem; text-align: center;">✅ Interlinked Capital</h3>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Interest Rate</span>
+                            <span style="color: #10b981; font-weight: 600;">Lower (2% fee capitalized)</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Credit Checks</span>
+                            <span style="color: #10b981; font-weight: 600;">Single Check Only</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Negotiation</span>
+                            <span style="color: #10b981; font-weight: 600;">Unbiased, we shop for you</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Turnaround Time</span>
+                            <span style="color: #10b981; font-weight: 600;">24hr to 2 weeks</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Bank Commissions</span>
+                            <span style="color: #10b981; font-weight: 600;">Zero, best deal negotiated</span>
+                        </li>
+                        <li style="padding: 0.75rem 0; display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-muted);">Total Cost</span>
+                            <span style="color: #10b981; font-weight: 700; font-size: 1.2rem;">✅ LOWER</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="glass" style="padding: 1.5rem; max-width: 700px; margin: 2rem auto 0; text-align: center;">
+                <p style="font-size: 1.1rem; color: var(--text); margin: 0;">
+                    <strong style="color: var(--accent);">The Smart Choice:</strong> By capitalizing just a 2% fee into your loan, you secure a lower interest rate — saving significantly over the finance term. One credit check, unbiased negotiation, and faster approvals.
+            </p>
+            
+            <div class="glass" style="padding: 1.5rem; max-width: 700px; margin: 2rem auto 0; text-align: center; background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3);">
+                <h4 style="color: #10b981; margin-bottom: 1rem; font-size: 1.1rem;">💡 The Math is Simple</h4>
+                <p style="font-size: 1rem; color: var(--text); margin-bottom: 0.75rem;">
+                    On a <strong>R1 million loan over 5 years</strong>, compare traditional bank financing vs Interlinked Capital:
+                </p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; text-align: left;">
+                    <div style="padding: 1rem; background: rgba(239, 68, 68, 0.1); border-radius: 8px;">
+                        <strong style="color: #ef4444;">Traditional Bank</strong><br>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">12% interest, no fee</span><br>
+                        <span style="font-size: 1.1rem; color: var(--text);">R22,244 / month</span><br>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Total: R1,334,667</span>
+                    </div>
+                    <div style="padding: 1rem; background: rgba(16, 185, 129, 0.1); border-radius: 8px;">
+                        <strong style="color: #10b981;">Interlinked Capital</strong><br>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">10% interest, 2% fee capitalized</span><br>
+                        <span style="font-size: 1.1rem; color: var(--text);">R21,672 / month</span><br>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Total: R1,300,319</span>
+                    </div>
+                </div>
+                <p style="font-size: 1rem; color: var(--text); margin-bottom: 0.5rem;">
+                    <strong>Result:</strong> You save <strong>R572/month</strong> — that's <strong>R34,348 total savings</strong> over 5 years, or <strong>R14,348 net</strong> after the R20,000 fee.
+                </p>
+                <p style="font-size: 0.95rem; color: var(--text-muted); margin: 0;">
+                    Even with the 2% fee capitalized, the 2% lower interest rate means you break even by month 35 — everything after is pure profit.
+                </p>
+            </div>
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="glass cta-card" style="max-width: 600px; margin: 0 auto;">
+                <div class="cta-content">
+                    <h2>Apply for Finance</h2>
+                    <p style="margin-bottom: 1.5rem;">Ready to grow your fleet? Contact us for bespoke commercial finance solutions.</p>
+                    
+                    <div style="text-align: left; background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 12px; margin-bottom: 1.5rem;">
+                        <p style="margin-bottom: 0;"><strong style="color: var(--accent);">Email:</strong> <a href="mailto:info@interlinkedcapital.co.za" style="color: var(--text); text-decoration: none;">info@interlinkedcapital.co.za</a></p>
+                    </div>
+                    
+                    <form action="mailto:info@interlinkedcapital.co.za" method="post" enctype="text/plain" style="text-align: left;">
+                        
+                        <!-- Company Details -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent); margin-bottom: 1rem; font-size: 1rem;">🏢 Company Details</h4>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="text" name="company_name" placeholder="Name of Entity *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="trading_name" placeholder="Trading Name" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="registration_number" placeholder="Company Registration Number *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="tax_number" placeholder="Tax Number" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="vat_number" placeholder="VAT Number" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="years_in_business" placeholder="Years in Business" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                            <div style="margin-top: 1rem;">
+                                <select name="entity_type" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                    <option value="">Entity Type *</option>
+                                    <option value="company">Company (Pty) Ltd</option>
+                                    <option value="cc">Close Corporation (CC)</option>
+                                    <option value="trust">Trust</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="sole">Sole Proprietor</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div style="margin-top: 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="number" name="num_trustees" placeholder="If Trust, how many Trustees?" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <select name="trustee_juristic" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                    <option value="">Any Trustee a Juristic Person?</option>
+                                    <option value="yes">YES</option>
+                                    <option value="no">NO</option>
+                                </select>
+                                <input type="text" name="co_cc_trust_name" placeholder="Co/CC/Trust Name" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="holding_company_reg" placeholder="Holding Company Reg. Number" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="holding_company_name" placeholder="Holding Company Name" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Details -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent); margin-bottom: 1rem; font-size: 1rem;">📞 Contact Details</h4>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="text" name="contact_person" placeholder="Contact Person Name *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="tel" name="cell_number" placeholder="Cell Number *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="email" name="email" placeholder="Email Address *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="tel" name="tel_number" placeholder="Tel Number" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                        </div>
+                        
+                        <!-- Business Address -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent); margin-bottom: 1rem; font-size: 1rem;">📍 Business Address</h4>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="text" name="registered_address" placeholder="Registered Office Address" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="suburb" placeholder="Suburb" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="postal_address" placeholder="Postal Address" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="street_address" placeholder="Street Address" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="period_at_address" placeholder="Period at Address (Years/Months)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                        </div>
+                        
+                        <!-- Finance Requirements -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent); margin-bottom: 1rem; font-size: 1rem;">💰 Finance Requirements</h4>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <select name="transaction_type" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                    <option value="">Transaction Type *</option>
+                                    <option value="instalment">Instalment Sale</option>
+                                    <option value="lease">Lease</option>
+                                    <option value="rental">Rental</option>
+                                    <option value="term_loan">Term Loan</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <input type="number" name="finance_amount" placeholder="Required Finance Amount (R) *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="term_months" placeholder="Term (Months) *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="deposit" placeholder="Deposit/Trade-in Amount (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                            <div style="margin-top: 1rem;">
+                                <input type="text" name="asset_description" placeholder="Description of Asset(s) to be Financed *" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                        </div>
+                        
+                        <!-- Financial Details of Asset -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent); margin-bottom: 1rem; font-size: 1rem;">📊 Financial Details of Asset</h4>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="number" name="selling_price" placeholder="Selling Price (VAT incl.) (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="trade_price" placeholder="Trade Price (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="extras_description" placeholder="Extras Description" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="retail_price" placeholder="Retail Price (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="total_extras" placeholder="Total Extras (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="sub_total" placeholder="Sub Total (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="insurance" placeholder="Insurance (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="principal_debt" placeholder="Principal Debt (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="residual_balloon" placeholder="Residual/Balloon Value (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <select name="initiation_fee_financed" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                    <option value="">Initiation/Processing Fee to be Financed?</option>
+                                    <option value="yes">YES</option>
+                                    <option value="no">NO</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Bank Details -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent); margin-bottom: 1rem; font-size: 1rem;">🏦 Bank Details</h4>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="text" name="bankers_name" placeholder="Banker's Name" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="bank_name" placeholder="Bank" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="branch" placeholder="Branch" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="branch_code" placeholder="Branch Code" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="account_number" placeholder="Account Number" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="auditors" placeholder="Auditors" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="bank_contact_person" placeholder="Contact Person" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="tel" name="bank_tel" placeholder="Bank Tel No" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="annual_turnover" placeholder="Annual Turnover (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="number" name="net_asset_value" placeholder="Net Asset Value (R)" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                        </div>
+                        
+                        <!-- Insurance Details -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent); margin-bottom: 1rem; font-size: 1rem;">🛡️ Insurance / Broker Details</h4>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="text" name="broker_name" placeholder="Name of Broker" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="broker_contact" placeholder="Broker Contact & Tel No" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="text" name="policy_number" placeholder="Policy Number" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                                <input type="date" name="renewal_date" placeholder="Renewal Date" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                            </div>
+                        </div>
+                        
+                        <!-- Required Documents -->
+                        <div class="glass" style="padding: 1rem; margin-bottom: 1.5rem; background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.3);">
+                            <h4 style="color: var(--accent); margin-bottom: 0.75rem; font-size: 1rem;">📋 Required Documents</h4>
+                            <ul style="margin: 0; padding-left: 1.2rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">
+                                <li>Brief background information on the company operations, contracts in place (if applicable)</li>
+                                <li>Latest company Financials and up to date management accounts (Balance Sheet and Income Statement)</li>
+                                <li>Latest 6 months company bank statements</li>
+                                <li>Personal assets and liabilities of all directors/members</li>
+                                <li>Debtors and Creditors List</li>
+                                <li>Quote for asset(s) to be financed</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Document Upload -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; color: var(--text-muted); margin-bottom: 0.5rem; font-size: 0.9rem;">📎 Upload Documents (PDF, JPG, PNG - Max 10MB each)</label>
+                            <input type="file" name="attachment" multiple accept=".pdf,.jpg,.jpeg,.png" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.1); color: var(--text); font-size: 1rem;">
+                        </div>
+                        
+                        <!-- Terms -->
+                        <div class="glass" style="padding: 1rem; margin-bottom: 1.5rem; font-size: 0.8rem; color: var(--text-muted);">
+                            <p style="margin-bottom: 0.5rem;"><strong>TERMS AND CONDITIONS</strong></p>
+                            <p style="margin-bottom: 0.5rem;">Interlinked Capital gathers & processes your personal information for the expressed purpose of Asset Finance.</p>
+                            <ol style="margin: 0 0 1rem 1rem; font-size: 0.75rem; color: var(--text-muted);">
+                                <li>In terms of the POPI Act, we verify your personal information as prescribed by legislation and as provided in the application.</li>
+                                <li>We process personal information for asset finance to conclude the transaction as part of the services requested from us.</li>
+                                <li>When the application gets submitted to a Credit Provider, a credit check will be conducted by the Credit Provider.</li>
+                                <li>The FIC Act of 2001 requires that personal information gets verified and disclosed to prevent & detect: fraud, money laundering, criminal activity and the identification of proceeds of unlawful activities.</li>
+                                <li>We process personal information in terms of obligations imposed on us by legislation: FAIS Act of 2002; POPI Act of 2013; FIC Act of 2001; NCA of 2005.</li>
+                                <li>Personal information gets shared when the application gets submitted to the Credit Provider; further processing will take place by the Credit Provider.</li>
+                                <li style="margin-top: 0.5rem;">An initiation fee of 2% (excl. VAT) of the asset value will be charged, capitalized into the finance amount. Should 2% be less than R10,000 (excl. VAT), a minimum fee of R10,000 (excl. VAT) will apply. All fees are payable upon successful funding of the application.</li>
+                            </ol>
+                            <p style="margin-bottom: 0.5rem; font-size: 0.8rem; color: var(--text);">APPLICANT'S DECLARATION:</p>
+                            <ol style="margin: 0 0 1rem 1rem; font-size: 0.75rem; color: var(--text-muted);">
+                                <li>I / We declare that the information provided is correct, and that no information was withheld or misrepresented.</li>
+                                <li>I/ We give authorisation that my/ our auditor and banker may be contacted, and grant permission to my/ our auditor and banker to disclose confidential details of my/ our accounts and financial statements, and provide the Credit Provider with copies of such financial information.</li>
+                                <li>I/ We consent to enquiries with any Credit Bureau from the Credit Provider on my/ our historic credit history.</li>
+                                <li>I/ We understand and accept the <strong>initiation fee of 2% (excl. VAT)</strong> of the asset value, or <strong>R10,000 (excl. VAT)</strong> minimum whichever is greater, as detailed in the Terms and Conditions above.</li>
+                                <li>I/ We understand the Terms & Conditions. By signing this application, I/ We accept the Terms & Conditions as set out above.</li>
+                                <li>I/ We confirm that we are duly authorised to consent to the above.</li>
+                            </ol>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><img src="ic-logo.jpg" alt="INTERLINKED CAPITAL" style="height: 40px;"></div>
+                <ul class="footer-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#fleet">Fleet</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="mailto:info@interlinkedcapital.co.za">Contact</a></li>
+                </ul>
+                <div class="footer-copy">© 2026 Interlinked Capital. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
