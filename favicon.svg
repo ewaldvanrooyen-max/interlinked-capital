@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 5729 5729" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-1044.461549,-611.69516)">
+        <circle cx="3908.508" cy="3475.742" r="2864.047" style="fill:rgb(239,240,238);"/>
+    </g>
+    <g id="bottom" transform="matrix(8.780283,0,0,-8.780283,879.464538,5061.416357)">
+        <path d="M53.9,206.2C83.6,206.2 107.8,182 107.8,152.3C107.8,122.6 83.6,98.4 53.9,98.4C24.2,98.4 0,122.6 0,152.3C0,182 24.2,206.2 53.9,206.2Z" style="fill:url(#_Linear1);fill-rule:nonzero;"/>
+    </g>
+    <g id="middle" transform="matrix(8.780283,0,0,-8.780283,879.464538,5061.416357)">
+        <path d="M105.9,334.5L185.8,289.9C195.1,297.3 208.1,302.9 223,302.9C252.7,302.9 276.9,278.7 276.9,249C276.9,224.8 260.2,204.4 237.9,198.8L237.9,105.9C260.2,98.5 276.9,78 276.9,53.9C276.9,24.2 252.7,0 223,0C193.3,0 169.1,24.2 169.1,53.9C169.1,78.1 185.8,98.5 206.3,105.9L206.3,198.8C185.9,204.4 169.1,224.8 169.1,249C169.1,254.6 169.1,258.3 171,262L91.1,308.5C79.9,299.2 66.9,293.6 53.9,293.6C24.2,293.6 0,317.7 0,347.5C0,377.3 24.2,401.4 53.9,401.4C83.6,401.4 107.8,377.2 107.8,347.5C107.8,343.8 105.9,340 105.9,334.5Z" style="fill:url(#_Linear2);fill-rule:nonzero;"/>
+    </g>
+    <g id="top" transform="matrix(8.780283,0,0,-8.780283,879.464538,5061.416357)">
+        <path d="M223,499.9C252.8,499.9 277,475.7 277,446C277,440.4 277,436.7 275.1,433L355,386.5C364.3,395.8 377.3,401.4 392.2,401.4C421.9,401.4 446.1,377.2 446.1,347.5C446.1,323.3 429.4,302.9 407.1,295.5L407.1,202.6C429.4,197 446.1,176.6 446.1,152.4C446.1,122.7 421.9,98.5 392.2,98.5C362.5,98.5 338.3,122.7 338.3,152.4C338.3,176.6 355,197 377.3,202.6L377.3,295.5C355,302.9 338.3,323.4 338.3,347.5C338.3,351.2 338.3,354.9 340.2,360.5L260.3,405.1C251,397.7 238,392.1 223.1,392.1C193.4,392.1 169.2,416.3 169.2,446C169.2,475.7 193.3,499.9 223,499.9Z" style="fill:url(#_Linear3);fill-rule:nonzero;"/>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(32.232017,98.728596,98.728596,-32.232017,32.136382,94.65904)"><stop offset="0" style="stop-color:rgb(178,117,42);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(242,197,59);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.883489,303.298,303.298,-19.883489,222.814346,21.024475)"><stop offset="0" style="stop-color:rgb(13,85,146);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(108,170,221);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(110.043039,270.500349,270.500349,-110.043039,315.717309,128.432686)"><stop offset="0" style="stop-color:rgb(52,91,48);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(140,191,134);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
